@@ -22,3 +22,8 @@ Call on a file worker. Keep source files and the destination directory under
 the caller's ownership during the write. The caller publishes the staged
 archive and manages its source workspace. The writer cleans up its partial
 output on failure or cancellation.
+
+## Maintainer documentation
+
+Repository guidance and task handoffs are linked from the
+[internal documentation index](docs/internal/INTERNAL_DOCUMENTATION.md).
